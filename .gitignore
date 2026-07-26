@@ -26,3 +26,4 @@ outputs/models/*.pkl
 *.log
 
 data/*.csv
+data/*.csv
