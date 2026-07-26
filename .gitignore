@@ -1,4 +1,28 @@
+# Virtual environment
 .venv/
+venv/
+
+# Python
 __pycache__/
+*.py[cod]
+*.pyo
+
+# Jupyter
 .ipynb_checkpoints/
-*.pyc
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Trained model binaries
+outputs/models/*.pkl
+
+# Temporary files
+*.tmp
+*.log
+
+data/*.csv
