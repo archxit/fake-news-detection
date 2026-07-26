@@ -80,4 +80,4 @@ Future extensions include:
 
 ## Author
 
-AI/ML Summer Internship Project
+Archit Srivastava
